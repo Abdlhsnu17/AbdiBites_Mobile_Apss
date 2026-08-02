@@ -115,11 +115,13 @@ profil, dan dashboard admin sederhana. Data produk masih ditanam di aplikasi
 dari data awal `backend/database/schema.sql`, sementara gambar menu memakai
 asset dari `backend/public/assets/uploads/`.
 
-Login admin:
+Login :
 
 | Peran | Email | Password |
 |---|---|---|
-| Admin | `admin@abdibites.test` | `admin123` |
+| Admin | `admin@gmial.com` | `170398` |
+| Pembeli | `pembeli@gmial.com` | `170398` |
+
 
 Pembeli dibuat lewat menu **Register** di aplikasi.
 
